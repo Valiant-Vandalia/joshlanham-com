@@ -13,6 +13,101 @@
 <link rel="stylesheet" href="../styles.css">
   <link rel="canonical" href="https://joshlanham.com/anne-bailey/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+.history main p a { display:inline; color:var(--wine); text-decoration:underline; text-underline-offset:3px }
+.history #get img { max-width:260px; box-shadow:0 9px 22px #30221120 }
+.history #get li { grid-template-columns:1fr auto }
+.history #get .button { grid-column:1/-1 }
+.history .story p, .history #record>p { max-width:72ch }
+.history .story h3, .history #record>h3 { margin-top:32px }
+.history .story .visual { width:min(95%,430px); margin:30px auto }
+.history .compact { display:grid; gap:16px; margin-top:24px }
+.history .compact article, .history main details { background:#fffdf8; border:1px solid var(--line); border-radius:6px }
+.history .compact article { padding:22px }
+.history .compact p { margin-top:10px }
+.history .compact ul { padding-left:20px; margin-bottom:0 }
+.history .compact li+li { margin-top:10px }
+.history :is(.role,.where,.snum,.yr,.prov,.credit) { color:var(--wine); font-weight:600 }
+.history main details { margin-top:12px }
+.history main h2+details, .history #record>p+details { margin-top:26px }
+.history main summary {
+  display:grid; grid-template-columns:minmax(0,1fr) auto; gap:6px 16px;
+  width:100%; min-height:48px; padding:18px clamp(16px,3vw,28px)
+}
+.history main summary:after {
+  grid-column:2; grid-row:1; width:10px; height:10px; margin:0 3px 5px;
+  background:none; box-shadow:none; border:solid var(--wine); border-width:0 2px 2px 0; transform:rotate(45deg)
+}
+.history main details[open]>summary:after { transform:rotate(225deg); margin:5px 3px 0 }
+.history main summary:hover, .history main details[open]>summary { background:#f5efe3 }
+.history .src summary>span { grid-column:1 }
+.history .stitle, .history #faq summary { font:700 23px/1.23 var(--serif) }
+.history .badge { justify-self:start; padding:3px 12px; border-radius:20px; background:var(--wine); color:white; font-weight:600 }
+.history .badge.part { background:#eee1c8; color:var(--ink) }
+.history .sdate { color:#5a6472; font-size:.95rem }
+.history .sbody, .history #faq details p { max-width:82ch; margin:auto; padding:22px clamp(16px,3vw,28px) }
+.history .sbody h4 { margin:24px 0 10px; font:700 23px var(--serif) }
+.history .sbody h4:first-child, .history .srctext p:first-child { margin-top:0 }
+.history .srctext { background:#f1e9d9; border-left:3px solid var(--wine); padding:clamp(14px,3vw,32px); font:19px/1.75 var(--serif) }
+.history .prov { border-top:1px solid var(--line); padding-top:14px; font-weight:400 }
+.history #print li { margin:0; padding:14px 0 }
+.history #print b { display:block; color:var(--wine); font:700 22px var(--serif) }
+@media (min-width:700px) {
+  .history .compact { grid-template-columns:repeat(2,1fr) }
+  .history #research article:nth-child(6) { grid-row:span 2 }
+  .history .story .visual { float:right; width:39%; margin:10px 6px 24px 5% }
+  .history .story .visual~h3 { clear:both }
+  .history .src summary { grid-template-columns:1fr auto auto; gap:6px 24px }
+  .history .src summary .badge { grid-column:2; grid-row:1/4 }
+  .history .src summary:after { grid-column:3; grid-row:1/4 }
+}
+@media (min-width:1000px) {
+  .history #get li { grid-template-columns:1fr 94px 180px }
+  .history #get .button { grid-column:3 }
+  .history .compact { grid-template-columns:repeat(3,1fr) }
+  .history #research .compact { grid-template-columns:repeat(2,1fr) }
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "name": "Life and Times of Anne Bailey",
+  "bookEdition": "Annotated edition",
+  "author": {
+    "@type": "Person",
+    "name": "Virgil A. Lewis"
+  },
+  "editor": {
+    "@type": "Person",
+    "name": "Joshua A. Lanham"
+  },
+  "isbn": [
+    "9798152215489",
+    "979-8-1684-1869-0"
+  ],
+  "offers": [
+    {
+      "@type": "Offer",
+      "name": "Paperback",
+      "price": "16.99",
+      "priceCurrency": "USD"
+    },
+    {
+      "@type": "Offer",
+      "name": "Kindle",
+      "price": "7.99",
+      "priceCurrency": "USD"
+    },
+    {
+      "@type": "Offer",
+      "name": "Hardcover",
+      "price": "24.99",
+      "priceCurrency": "USD"
+    }
+  ]
+}
+</script>
 </head>
 <body class="history">
 <a class="skip" href="#main">Skip to content</a>
@@ -49,10 +144,12 @@
 <p class="tag">Annotated edition, Josh Lanham as editor</p>
 <h1>Life and Times of Anne Bailey</h1>
 <p class="lede">By Virgil A. Lewis (1891). Edited, with a foreword, introduction, and notes, by Joshua A. Lanham.</p>
-<p>Anne Bailey was the frontier scout the valley called Mad Anne. In 1791, with Fort Lee at Charleston short on powder, she rode to Fort Randolph at Point Pleasant and came back with the powder that kept the fort in the fight. Virgil A. Lewis, West Virginia's first state historian, told her life in 1891. This edition brings his book back clean and checked.</p>
+<p>Anne Bailey was the frontier scout the valley called Mad Anne. In 1791, with Fort Lee at Charleston short on powder, she rode to Fort Savannah at Lewisburg and came back with the powder that kept the fort in the fight. Virgil A. Lewis, West Virginia's first state historian, told her life in 1891. This edition brings his book back clean and checked.</p>
 </div>
 </section>
-<section class="section">
+<section class="split" id="get">
+<img src="../assets/anne-cover.webp" width="700" height="1120" alt="Life and Times of Anne Bailey, annotated edition cover" loading="lazy">
+<div>
 <h2>Get the book</h2>
 <ul class="formats">
 <li>
@@ -69,6 +166,8 @@
 <h3>Hardcover</h3>IngramSpark library edition, ISBN 979-8-1684-1869-0</div>
 <strong>$24.99</strong></li>
 </ul>
+<p>Libraries can order the IngramSpark hardcover library edition through Ingram. For questions, use the <a href="/about/#contact">contact form</a>.</p>
+</div>
 </section>
 <section class="section">
 <h2>What this edition adds</h2>
@@ -92,9 +191,252 @@
 </article>
 </div>
 </section>
-<section class="note">
-<h2>Go deeper</h2>
-<p>The Anne Bailey site carries the full archive, the primary sources in full text, the people and tales, and the research notes behind the edition. The book page there for libraries carries the Ingram order details for the hardcover.</p>
+<section class="section story" id="powder-ride">
+<h2>The Powder Ride</h2>
+<p>One ride made her a legend: a hundred miles of wilderness, alone, to bring powder back to Fort Lee.</p>
+<div class="visual"><img src="../assets/anne-portrait.webp" width="800" height="634" alt="Anne Bailey, from Henry Howe's Historical Collections of Ohio (1888)" loading="lazy"></div>
+<h3>A hundred miles, alone, for powder</h3>
+<p>Tradition places the ride in 1791. Fort Lee, at the meeting of the Elk and the Kanawha where Charleston now stands, was short of powder with an attack expected. Anne Bailey volunteered, rode alone through a hundred miles of wilderness to Fort Savannah at Lewisburg, and came back leading a horse loaded with the powder the fort needed.</p>
+<p>The ride made her name. Generations of valley storytellers kept it, and it is still the first thing most people learn about Mad Anne Bailey: the widow who would go when no one else would.</p>
+<h3>From her lifetime to the history books</h3>
+<p>Anne's 1825 obituary already carried a ride for powder, reported on Colonel William Clendenin's authority. In 1852 Elizabeth F. Ellet printed the complete Fort Lee siege and ride in <i>The Pioneer Women of the West</i>, from an account prepared by General Lewis Newsom of Gallipolis, who had seen Anne himself as a boy. Charles Robb turned the ride into a poem in 1861, and Virgil A. Lewis printed the poem and the story in full in his 1891 biography.</p>
+<p>Anne told her working life in her own words to the writer Anne Newport Royall, who printed it in 1826: shouldering her rifle and leading a horse laden with ammunition two hundred miles when no man could be found to undertake the task, steering by a pocket compass and swimming the streams.</p>
+<h3>Her road is still there</h3>
+<p>The wilderness trace she rode became the James River and Kanawha Turnpike, followed today, roughly, by U.S. Route 60, the Midland Trail, from Charleston through the Gauley country to Lewisburg. You can drive her ride in an afternoon, past Hawks Nest and the Sewell Mountains, on the same corridor Lewis describes.</p>
+<p>Start where she started: <a href="#fort-lee">Fort Lee in Charleston</a>.</p>
+</section>
+<section class="section story" id="fort-lee">
+<h2>Fort Lee, Charleston</h2>
+<p>The fort she scouted for still anchors her story, at the corner of Brooks Street and Kanawha Boulevard in Charleston.</p>
+<h3>The fort at Brooks Street and Kanawha Boulevard</h3>
+<p>Fort Lee was built in the spring of 1788 at the confluence of the Kanawha and Elk rivers, on the site of present day Charleston. Nothing of the fort stands, but the ground is marked: a West Virginia highway marker stands in the 1100 block of Kanawha Boulevard near Brooks Street, and a stone monument set by the Daughters of the American Revolution in 1915 marks the site itself. A second Charleston marker nearby names Mad Anne among the scouts who lived at the fort.</p>
+<p>Anne Bailey lived at Fort Lee and scouted from it in the fort's dangerous years. It is the fort of the <a href="#powder-ride">powder ride</a>, the place she would not leave and the garrison tradition says she saved.</p>
+<h3>A piece of the fort survives</h3>
+<p>A table made from the wood of Fort Lee's own blockhouse stands in the West Virginia State Museum at the Capitol Complex in Charleston, a few blocks from where the fort stood. Stand at Brooks Street and Kanawha Boulevard, read the marker, then go and touch the fort's timber indoors.</p>
+<p>Her whole valley is still visitable: her grave at Tu-Endie-Wei Park in Point Pleasant, the battle ground where her first husband fell in 1774, and Lewisburg, the ride's destination.</p>
+</section>
+<section class="section" id="record">
+<h2>The Primary Sources</h2>
+<p>The actual documents under the legend, in full where the full text survives, each labeled for what it is and where it came from. Where only an extract or a citation survives in the files, the label says so.</p>
+<details class="src">
+<summary><span class="snum">Source 01</span><span class="stitle">Anne Newport Royall, Sketches of History, Life, and Manners, in the United States</span><span class="sdate">New Haven, 1826, pp. 48-50</span><span class="badge ">Full text</span></summary>
+<div class="sbody">
+<h4>What this is</h4>
+<p>Royall met Anne Bailey in her last years and published this account within a year of her death. It is the closest thing to Anne telling her own story: the ammunition carrying, the pocket compass, and the swimming of streams are all here, in Bailey's reported words, decades before Lewis wrote.</p>
+<h4>The text</h4>
+<div class="srctext"><p>And more than all this, I have seen the celebrated heroine, Ann Bailey, who richly deserves more of her country, than a name in its history.</p><p>This female is a Welch woman, and is now very old. At the time Gen. Lewis's army lay at the Point, a station on Kenhawa river, Ann would shoulder her rifle, hang her shot-pouch over her should, and lead a horse laden with ammunition to the army, two hundred miles distant, when not a man could be found to undertake the perilous task - the way thither being a perfect wilderness, and infested with Indians. I asked her if she was not afraid - she replied, "No, she was not; she trusted in the Almighty - she knew she could only be killed, and she had to die some time." I asked her is she never met with the Indians in her various journies, (for she went several times.) "Yes, she once met with two, and one of them said to the other let us kill her, (as she supposed, from the answer of the other,) no, said his companion, ___ dam, too good a soger, and let her pass:" but how, said I, did you find the way, - "Steered by the trace of Lewis's army, and I had a pocket compass too." "Well, but how did you get over the water courses?" Some she forded, and some she swam, on others she made a raft; she "halways carried a hax and a hauger, and she could chop as well has hany man;" such was her dialect. This is a fact that hundreds can attest. A gentleman informed, that while the army was stationed near the mouth of Elk, he walked down that river to where it intersects with Kenhawa, for the purpose of fishing; he had not remained long there before he heard a plunge in the water, and upon looking up, he discovered Ann on horseback swimming toward him; when the horse gained the landing, she observed, "cod, I'd like to a swum." She was quite a low woman in height, but very strongly made, and had the most pleasing countenance I ever saw, and for her, very affable. "And what would the General say to you, when you used to get safe to camp with your ammunition." "Why he'd say, you're a brave soldier, Ann, and tell some of the men to give me a dram." She was fond of a dram. When I saw the poor creature, she was almost naked; she begged a dram, which I gave to her, and also some other trifle. I never shall forget Ann Bailey. The people here repeat many sayings of hers, such as "the howl upon the helm on the bank of the helk" - that is, an owl on an elm upon the bank of Elk river.</p></div>
+<h4>What it shows</h4>
+<p>Royall supports repeated ammunition runs to General Lewis's army at the Point, on Bailey's own telling. She names no siege, no Fort Lee, and no single rescue ride. She also calls Bailey "a Welch woman," which stands uncontradicted against the Liverpool birth story, and she never uses the name "Mad Anne."</p>
+<p class="prov">Text: West Virginia Archives and History transcription of the Sketches (fetched December 13, 2026), verified against the printed account in the edition's research. Spellings are Royall's as transcribed, including "Kenhawa" and the dialect lines.</p>
+</div>
+</details>
+<details class="src">
+<summary><span class="snum">Source 02</span><span class="stitle">The Gallipolis obituary, Gallia Free Press</span><span class="sdate">December 3, 1825</span><span class="badge ">Full text as reprinted</span></summary>
+<div class="sbody">
+<h4>What this is</h4>
+<p>Anne Bailey's death notice, datelined Gallipolis, Ohio, headed "LONGEVITY." The original Gallia Free Press issue is not digitized; the text survives through reprints, and this is the fullest: the Boston News-Letter and City Record reprint of January 14, 1826, which credits the Free Press at its close. A second Boston reprint, in the Boston Traveler of January 13, 1826, agrees on the "at least 115 years" age; Henry Howe's later transcription (1888) reads "at least 125 years," a transmission variant. The Dictionary of Virginia Biography cites the notice as the Gallia Gazette; Howe, who had the item copied from his father's paper, names the Gallia Free Press, and the research treats the Gazette citation as a misnaming.</p>
+<h4>The text</h4>
+<div class="srctext"><p>Gallipolis, (Ohio) Dec 3 - LONGEVITY. - Died, in Harrison township, in this county, on Tuesday the 22d ult. Mrs. Anne Bailey. From the best accounts we have had, she must have been at least 115 years of age. According to her own account, her father was a soldier in Queen Anne's war - on getting a furlough to go home he found his wife with a fine daughter in her arms, whom he called Anne, after the Queen, as a token of respect. In 1714 she went from Liverpool to London, with her mother, on a visit to her brother. While there, she saw Lord Lovett beheaded. She came to the United States the year after Braddock's defeat, aged then 46 years. Her husband was killed at the battle of Point Pleasant in 1774. After that, to avenge his death, she joined the garrison, under the command of Col. Wm. Clendenin, where she remained until the final departure of the Indians from the country. She was always noted for intrepid bravery. Col. Clendenin says, that, while he was commander of the garrison where Charleston, Kanawha, is now located, an attack by Indians was hourly expected. On examination, it was believed that the ammunition on hand was insufficient to hold out a siege of any length. To send even two, three, or four men to Lewisburg, the nearest place it could be had, a distance of 100 miles, was like sending men to be slaughtered... While in this state Anne Bailey volunteered to leave the fort in the night, and go to Lewisburg. She did so, and travelled the wilderness where not the vestige of a house was to be seen, arrived safe at Lewisburg, delivered her orders, received the ammunition, and returned safe to her post amidst the plaudits of a grateful people. - Free Press.</p></div>
+<h4>What it shows</h4>
+<p>This is the first published account of a ride for powder: a night ride to Lewisburg, on Colonel William Clendenin's stated authority, printed eleven days after her death. It describes an attack hourly expected, not a siege that occurred. Its age claim, "at least 115," is false by arithmetic against the documented chronology, and its internal dates cannot stand together; the notice does not establish who originated the age. "Lord Lovett" is printed so; the man was Lord Lovat, executed in 1747.</p>
+<p class="prov">Text: the Boston News-Letter and City Record reprint, January 14, 1826, as transcribed and verified in the edition's research (2026). One ellipsis in the Clendenin passage is preserved as it stands in the held transcription.</p>
+</div>
+</details>
+<details class="src">
+<summary><span class="snum">Source 03</span><span class="stitle">J. E. Worcester, "Remarks on Longevity and the Expectation of Life in the United States"</span><span class="sdate">Memoirs of the American Academy of Arts and Sciences, 1833</span><span class="badge part">The table row, verbatim</span></summary>
+<div class="sbody">
+<h4>What this is</h4>
+<p>An early American life-expectancy study. In its table of United States instances of longevity at 110 years and upwards, at printed page 19, Anne Bailey appears as a data point, carried there by her obituary's exaggerated age.</p>
+<h4>The text</h4>
+<div class="srctext"><p>Anne Bailey &nbsp;|&nbsp; Harrison, Ohio &nbsp;|&nbsp; 1825 &nbsp;|&nbsp; 115</p><p>The paper's tail note, printed page 44: "Presented to the Academy in 1825, and printed in 1826."</p></div>
+<h4>What it shows</h4>
+<p>Before Robb's poem (1861) and before Lewis (1891), Anne Bailey's name had already traveled a second time into print, from a Gallipolis obituary into one of the earliest American life-expectancy studies, carried entirely by the false age. Worcester himself warns in his text that reported ages of this kind are often exaggerated. The identification rests on a four-part match with the 1825 obituary: the name, Harrison (Township), the death year 1825, and the age. The row is datable only as "by 1833," because the printed text was revised after 1825. Worcester credits his cases of 110 and upwards largely to the collections of former New Hampshire governor William Plumer; assigning this entry to Plumer's files is a hypothesis, not a documented fact. The copying chain was tested in full: Thomas Bailey's Records of Longevity (1857), Barnard Van Oven (1853), and W. J. Thoms, Human Longevity (1873) were each read entire, and none carries the Anne Bailey entry. The chain breaks after Worcester.</p>
+<p class="prov">The row is verbatim, verified in two copies: the JSTOR scan (stable URL jstor.org/stable/25057908) and the National Library of Medicine copy on the Internet Archive. The full 44-page paper is not reproduced here; Worcester's cautionary text is summarized above, not quoted, beyond the tail note.</p>
+</div>
+</details>
+<details class="src">
+<summary><span class="snum">Source 04</span><span class="stitle">Elizabeth F. Ellet, The Pioneer Women of the West, Chapter XIV, "Ann Bailey"</span><span class="sdate">New York, 1852, pp. 245-253</span><span class="badge ">Full text</span></summary>
+<div class="sbody">
+<h4>What this is</h4>
+<p>The first full telling of the Fort Lee siege and powder ride in print, nine years before Charles Robb's 1861 poem. Ellet's Bailey material came from an account prepared for her by General Lewis Newsom of Gallipolis, who had seen Bailey himself in his Greenbrier boyhood and knew her Gallipolis years as an adult. The complete chapter is below, page breaks marked, original spellings kept. The first three pages are Newsom's account of the French settlement of Gallipolis; Anne enters on page 248.</p>
+<h4>The text</h4>
+<div class="srctext"><p><span class="yr">[p. 245]</span> The account of the first settlement of Gallipolis, Ohio, forms a curious piece of pioneer history. When the disturbances of the French Revolution had driven many families from their native country, an office was opened in Paris for the sale of American lands owned by the &quot;Scioto Company,&quot; and situated on the west bank of the Ohio river, above the mouth of the Big Scioto in the Northwest Territory. A general prospectus was issued, setting forth that the company owned a million of acres; the advantages to the emigrant and ultimate value of the land, were glowingly painted, and hundreds rushed to the agents to purchase estates which might be acquired at a very moderate price. Some five or six hundred emigrants, including doctors, lawyers, officers, merchants, manufacturers, mechanics, farmers, gardeners, etc., with their deeds in their hands, and eager with hope and expectation, sailed in February, 1790, from Havre de Grace, five ships being chartered to convey them to Alexandria, Virginia. They were received with a warm and hospitable welcome by the inhabitants of that town, supplied with portions of their stores, and taught all that was necessary to learn as to the manner of living in the new country.*</p><p><span class="yr">[p. 246]</span> From a correspondence opened with the Secretary of the Treasury of the United States, the emigrants learned that the Scioto Company had failed in their engagements to government, and that the lands purchased from the Treasury Board had reverted and been sold in 1787 to the agents for the directors of the Ohio Company, pursuant to an act of Congress passed the July preceding. This was the first knowledge they had of their true situation, and the imposition practised on them. A general meeting was called, and a committee appointed to go to New York and demand indemnification of the acting agent for the Scioto Company, while another committee was to appeal to President Washington for a redress of their grievances. The result of the application to the agent of the Scioto Company was the promise that other lands should be secured to the emigrants in fulfilment of the engagements entered into, and that the site of Gallipolis should be surveyed into lots, houses erected, with defences against the Indians, and wagons and supplies provided to convey the colonists to Ohio. Notwithstanding this flattering report of their committee, many of them had no hope that the promises would be fulfilled, and removed to New York, Philadelphia, and elsewhere. As soon as wagons could be procured, the others left Alexandria and passed through Winchester to Brownsville on the Monongahela, where they were detained, as boats were not in readiness to proceed. They had shanties to lodge in, but the fall rains had set in, and they suffered many privations. Their voyage further was not a pleasant one, the river being low, and shoals frequent; but after a weary progress they reached the place of destination, in October, 1790, and landed with great joy. Surveyors had been sent to lay out the town, and workmen to build houses, and the first tree had been cut down on the 8th of June, by Col. Robert Safford. Four rows of twenty cabins, each with a door, windows, and wooden chimney, were put up, and as a better sort of habitation for those of the superior class, two rows of huts of hewn logs, a story and a half in height. Block-houses two stories high were also erected, with a high stockade fence, forming a sufficient fortification against attack. In one of the better cabins was a room <span class="yr">[p. 247]</span> used for a ball-room and council chamber. As soon as the quarters of each family were assigned, their massive chests were opened and relieved of the ponderous contents, which were distributed in the community.</p><p>They entered upon the new mode of life with cheerfulness and a social spirit; they had soirées, music, and dancing regularly; some had mingled in the higher circles abroad and had cultivated literary tastes, and there were scientific men who had spent years of study in the first European institutions. Few of them had ever wielded an axe, but they did not shrink from severe labor; they cleared the forest, prepared the soil for cultivation, and soon changed the wilderness to a land of more inviting aspect. A corps of hunters brought in regular supplies of game, and flour and grain were procured from Western Pennsylvania. From the commencement of the settlement service was performed by a Catholic priest, which was regularly attended by the emigrants. In a short time different branches of business were commenced, retail stores opened, and manufactures offered for sale and carried to other places.</p><p>In the spring of 1791, a party was sent out to explore the lands from Gallipolis to the confluence of the Big Scioto with the Ohio. A keel-boat was chartered and a crew obtained, with hunters, spies, and scouts, making a formidable appearance with their camp equipage and war accoutrements, while the colonists assembled to bid them adieu. They reached the mouth of the Big Scioto by the aid of poles, pikes, &amp;c., ascended it about a mile, and encamped near the site of the court-house in Portsmouth. The country was then explored, and the lands examined along the banks of the river; the hunters bringing in abundance of deer, turkeys, and other game. On their return to Gallipolis, their report was joyfully received, and hope was entertained that the Scioto company would yet put the colonists in possession of the lands they had purchased.</p><p>It was now announced that a hostile band of Indians had been prowling in the neighborhood; one emigrant was killed and two were taken prisoners, while several horses and cattle were carried off. A defensive force was organized, and on application to the Secretary <span class="yr">[p. 248]</span> of War, assistance was sent. Few further depredations, however, were committed by the Indians, though they came occasionally to peep at the dances of the colonists, and the settlement continued for so long a time to enjoy immunity from attack, that it was supposed that the savages entertained unusually friendly feelings towards the French. After the victories of Gen. Wayne and the establishment of peace, a free intercourse was maintained between the residents at Gallipolis and the colonists from Massachusetts living at Marietta. The former soon became convinced that the agents of the Scioto Company could never secure them in the possession of their lands, and after some further endeavors to procure redress by prosecuting their claims, they were obliged to give up the hope of having their rights conceded. In a negotiation afterwards with the Ohio Company, many of the settlers were disappointed, and feeling themselves deceived, left the settlement, reducing the numbers of those remaining to about three hundred. A petition to Congress for an appropriation of lands for their benefit, presented by M. Gervais, resulted in the grant of twenty thousand acres, to be equally divided among the French emigrants living at Gallipolis at a certain time, under conditions that secured their settling there for some years. Other grants were afterwards made to other colonists opposite and below the mouth of Little Sandy River in Kentucky. Improvements in the lands went on: apple and peach orchards were planted, and the cider and brandy manufactured became a source of revenue. New emigrants came in, and in 1803, Gallia county was erected, Gallipolis being the county seat.</p><p>So interesting and romantic is the story of this settlement by the French, that no apology will be necessary for connecting the narrative with a brief notice of a remarkable woman, remembered by all the old inhabitants of Gallipolis, and throughout Western Virginia, and known by name to almost every child in the country. She was sometimes called &quot;Mad Ann,&quot; and was a terror to refractory urchins. Her maiden name was Hennis. She was born at Liverpool, married Richard Trotter at the age of thirty, and came with him to the American colonies; both, on account of poverty, being <span class="yr">[p. 249]</span> &quot;sold out&quot; to service, according to custom, for the payment of the passage money, to a gentleman in Augusta county, Virginia. Having served him faithfully for the stipulated time, they became settlers.</p><p>The frontier having suffered much from Indian attacks, in the summer of 1774, Lord Dunmore, governor of Virginia, collected forces for an expedition against the Indian towns on the Scioto. Gen. Lewis, who had signalized himself in the field of Braddock&#x27;s defeat, was ordered to march with his division to the junction of the Great Kanawha with the Ohio. Richard Trotter was a volunteer in his force. Lewis halted on the ground now occupied by the village of Point Pleasant, to await further communications from the commander-in-chief; but before his men could erect defences, except a few fallen trees, the scouts came into camp with intelligence that an army of Indian warriors was in their immediate vicinity. The troops were put in battle array, and in a very short time, on the morning of the 10th of October, a general engagement took place, in which the Virginians suffered great loss, though the Indians retreated. Among those engaged in this memorable battle, we find the names of Shelby, Sevier, and James Robertson.</p><p>Trotter was killed in this battle. From the period of his death, a strange and wild spirit seemed to possess the widow, who frequently expressed her hatred of the Indians, and her determination to have revenge. The opinion entertained by her neighbors that her intellects were somewhat disordered, was confirmed by her entire abandonment of all feminine employments. She no longer sewed, spun, or attended to household or garden concerns, but practised with the rifle, slung the tomahawk, and rode about the country attending every muster of soldiers. She even in part discarded female attire, and was seen clad in a hunting-shirt and moccasins, wearing her knife and tomahawk, and carrying her gun. Her manly spirit and resolve to avenge the death of her husband did not prevent her contracting a second alliance, and it was as Ann Bailey that, several years afterwards, she followed a body of soldiers sent to garrison a fort on the Great Kanawha, where Charleston is now located. The men often practised shooting at a target, and Ann, ambitious to display <span class="yr">[p. 250]</span> her skill, would contend with the best marksmen and sometimes carry off the prize. At parade she handled fire-arms with the expertness of a warrior, and the rifle was her constant companion. Howe, in his historical work on Virginia, mentions that she frequently acted as a messenger, carrying letters from the fort to Point Pleasant, and that she generally rode on horseback, with a rifle over her shoulder, and a knife and tomahawk in her belt. At night she would encamp in the woods, letting her horse go free, and then walking back some distance on the trail to escape discovery by the vigilant savages.</p><p>Marauding parties of Indians were often seen in the valley of the Kanawha, and the Virginians doubted not their intention of making a desperate effort to dislodge them from this favorite hunting-ground. A runner was sent from Capt. Arbuckle, at Point Pleasant, to Capt. Clendenin, the commander of the garrison, with information that a hundred or more Indian warriors had been seen the day previous crossing the Ohio at Racoon Island, some ten miles below. It was supposed their design was to attack the fort at Charleston, or at Big Levels, in Greenbrier county. All the inhabitants around were immediately gathered into the fort.</p><p>At this crisis the terrible fact was announced that their ammunition was nearly exhausted. It was determined to send immediately to Camp Union, now Lewisburg, for a supply; but few men could be spared from the fort, and none was willing to encounter, with a small party, the perils of a hundred miles&#x27; journey through a trackless forest. Mrs. Bailey heard of the difficulty, and instantly offered her services, saying she would go alone. Her acquaintance with the country, her excellent horsemanship, her perseverance, and fearless spirit, were well known, and the commander of the garrison at length yielded to her solicitation. A good horse was furnished her, with a stock of jerked venison and johnny-cake; she set her face towards Greenbrier, armed with rifle, etc., and resolutely overcoming every obstacle in the ruggedness of the way through the woods, the mountains she had to cross, and the rivers to swim, undaunted by the perils threatening from wild beasts and straggling parties of Indians, <span class="yr">[p. 251]</span> she reached Camp Union in safety, delivered her orders, and being provided with a led horse fully laden, as well as her own, set forward on her return.</p><p>She used to relate how her trail was followed for hours together by wolves, watching for an opportunity to attack her horses. When night set in she was compelled to make large fires to keep the wild beasts at bay. To protect herself in slumber from the danger of rattlesnakes and copperheads, which infested the wilderness, she had to construct a pioneer bedstead every night, by driving into the ground four forked sticks about three feet high, adjust upon them other sticks to serve as bed rails and slats, and overlay them with a quantity of green boughs, her blanket serving as a musquito bar. Thus she would sleep amidst the howling of wolves, the screaming of panthers, and the buzzing of troublesome insects; at break of day replacing the loads on her horses, and resuming her journey, her simple breakfast being eaten on horseback. She arrived in safety with her supplies at the fort. It is said that the premeditated attack was made the very next day, and that the Indians were repulsed after a severe conflict. Mrs. Bailey was actively employed during the siege, and tradition says, fired several times upon the assailants. She always insisted that she had killed one Indian at least, and thus accomplished her revenge. The commandant has been heard to say that the fort could not have been saved without the timely supply of ammunition, thus giving the credit to Mrs. Bailey&#x27;s exploit, which indeed is scarcely paralleled even among the many instances of heroism that abound in the history of the Revolutionary war.</p><p>After the troubles with the Indians were over, Mrs. Bailey still retained her singular habits. She spent much of her time in fishing and hunting, and would shoot deer and bears with the expertness of a backwoodsman. In person she was short and stout, and of coarse and masculine appearance, and she seldom wore a full woman&#x27;s dress, having on usually a skirt with a man&#x27;s coat over it, and buckskin leggins. The services she rendered in the war had greatly endeared her to the people, and her eccentricities were regarded with an indulgence <span class="yr">[p. 252]</span> that would not have been extended to one who had no such claims to gratitude. She annually visited many of the people of West Virginia, and received presents in clothing and other articles. Gen. Newsom recollects seeing her in his boyhood, passing from the Kanawha Valley to the counties near the Alleghanies, and returning with her horse laden with gifts from those who remembered her achievement. Thus &quot;Mad Ann&quot; and her black horse, which she called &quot;Liverpool&quot; in honor of her birthplace, were always greeted with a smile of welcome wherever she chose to stop. When her son came to Ohio, where he owned a large body of land, she came with him, and lived a few miles from Gallipolis. Here she was accustomed to wander about the country, received by all as a privileged visitor, and supplied according to her need. She seldom failed, whenever there was a muster of the militia, to attend, armed like a soldier, and march in the ranks. &quot;Not a man of them would have put her out,&quot; said the General, in recounting the narrative. She loved solitude, and spent most of her time alone, but often gathered the neighbors around her to relate the story of her adventures. It must be added that among her masculine habits she had that of drinking occasionally, and that she sometimes exercised her skill in boxing, an accomplishment in which she was well versed. She could read and write, and seems to have possessed an unusual share of intelligence for one of her station in life.</p><p>A gentleman residing in Nashville, said he had seen her frequently near Point Pleasant, about the year 1810 or 1811. She called her gun and canoe &quot;Liverpool,&quot; as well as her horse. She often took it upon herself to enforce the keeping of the Sabbath by taking up such boys as she found wandering about on that day, and compelling them to sit around her in a cabin, while she opened school exercises for their instruction, greatly to the terror of the delinquents. The gentleman referred to said he was chased by her some distance on one of these occasions, and though lamed by a bruise on his foot, ran as for dear life, having made his escape by jumping out of the window of the hut where she had imprisoned a number of boys.</p><p>Mrs. Bailey&#x27;s life was prolonged far beyond the ordinary limits; <span class="yr">[p. 253]</span> according to her own account, she numbered several years over a century. Her death took place in 1825. The place of her burial is on a lonely hill near her son&#x27;s residence, in the solitude of the woods, unmarked by a headstone. Gen. Newsom suggests that her remains should be removed by the citizens of Virginia to the spot where the fort stood in Charleston, and honored by a suitable monument.</p><p>\* Footnote, p. 245: &quot;This account is abridged from one prepared by Gen. Lewis Newsom, one of the early residents of Gallipolis. He has also favored me with notices of Mrs. Bailey&#x27;s life.&quot;</p></div>
+<h4>What it shows</h4>
+<p>The complete siege and ride was in print in 1852, from a named, checkable informant. Against it: the Dictionary of Virginia Biography states the legend "did not appear in print until the 1860s," and Hall calls an 1856 magazine piece "the very earliest version." Both fail against Ellet. Newsom's 1852 proposal that her remains be brought back and monumented is the earliest such proposal anywhere; it was carried out, to Point Pleasant instead of Charleston, in 1901.</p>
+<p class="prov">Full chapter, transcribed from the proofread text of the Porter &amp; Coates reprint (Philadelphia, 1873) and checked against the Internet Archive scan of the same pagination (identifier pioneerwomenofwe00elle). The chapter first appeared in the Scribner first edition (New York, 1852), same pages 245-253.</p>
+</div>
+</details>
+<details class="src">
+<summary><span class="snum">Source 05</span><span class="stitle">Greenbrier County marriage record: John Bailey and Ann Trotter</span><span class="sdate">November 3, 1785</span><span class="badge part">Citation and abstract</span></summary>
+<div class="sbody">
+<h4>What this is</h4>
+<p>The firmest document in Anne Bailey's file: her second marriage, recorded in Greenbrier County. Lewis cites it precisely in the 1891 book and repeated the citation in his 1910 chronology. The Dictionary of Virginia Biography cites the same record through the published register: Norman Pontiff Evans, ed., A Register of the Marriages Celebrated in Greenbrier County, (West) Virginia, 1781-1849 (1983), p. 3.</p>
+<h4>The text</h4>
+<div class="srctext"><p>"Bailey, John and Ann Trotter, November 3, 1785, by John McCue."</p><p>Marriage Record No. 1, page 7, County Clerk's office, Lewisburg. The Reverend John McCue officiated.</p></div>
+<h4>What it shows</h4>
+<p>Anne, widowed by Richard Trotter's death at Point Pleasant in 1774, married John Bailey on November 3, 1785. It is one of only two records in which she appears in her own name between 1785 and 1825; the other is the 1794 Kanawha court order, Source 06 below.</p>
+<p class="prov">The entry above is the published transcription (Journal of the Greenbrier Historical Society, vol. 3, no. 4, 1979). The register page itself is not reproduced here; the original record is at the Greenbrier County Clerk's office, Lewisburg, West Virginia.</p>
+</div>
+</details>
+<details class="src">
+<summary><span class="snum">Source 06</span><span class="stitle">Kanawha County court order: Anne presents John Bailey's will</span><span class="sdate">November 3, 1794</span><span class="badge ">Full text</span></summary>
+<div class="sbody">
+<h4>What this is</h4>
+<p>The second of the two records in which Anne appears in her own name, and this edition's own find, harvested from the filmed Kanawha County court record book in 2026 and filed as project source S328.</p>
+<h4>The text</h4>
+<div class="srctext"><p>Court header, page 40:</p><p>"At a Court held for Kanawha County November 3rd 1794. Present Francis Watkins, George Alderson, James Vanbebber and George Clendenin Gentlemen"</p><p>The Bailey entry, page 40 (last entry of the term):</p><p>"The last will and Testament of John Baily deceased being this day produced in Court by Ann Baily widow and Relict of the said John Bailey decd and Isaac Mason and Samuel Mason the witnesses thereto not appearing to prove the same It is the opinion of this Court that the Papers belong to said Estate be deposited in the office untill further Proceedings can be had therein"</p><p>Followed by: "Ordered that this Court do adjourn till Court in Course" - signed F. Watkins.</p></div>
+<h4>What it shows</h4>
+<p>Anne did not complete probate of John Bailey's will on November 3, 1794. She produced the will in court as his widow; the subscribing witnesses, Isaac Mason and Samuel Mason, did not appear to prove it; the court ordered the estate papers deposited in the clerk's office until further proceedings. No further proceedings on the will appear in the court record book through 1803, and the will's text was never copied into Deed Book A, where the other wills of the decade stand. The will itself survives nowhere in the filmed records. John Bailey was therefore dead by November 3, 1794, which corrects Lewis's printed death year of 1802. The Dictionary of Virginia Biography, on its own records, had already concluded he died not long before November 1794.</p>
+<p class="prov">Citation: Kanawha County (Va.) Court Record Book, 1788-1803, pp. 40-41; FamilySearch Film 530753, DGS 008218841, image 27. Transcribed from the page image and verified on the image before filing.</p>
+</div>
+</details>
+<details class="src">
+<summary><span class="snum">Source 07</span><span class="stitle">Daniel Boone to Governor Henry Lee</span><span class="sdate">December 12, 1791, as printed in Lewis, Chapter VI</span><span class="badge part">The letter as printed</span></summary>
+<div class="sbody">
+<h4>What this is</h4>
+<p>A genuine document of the valley's military condition in the year Lewis assigns to the ride. Boone, then lieutenant-colonel of Kanawha County and living in the valley, reports the county's military establishment to Governor Henry Lee. Lewis prints the letter in Chapter VI of the 1891 book, with its original spellings.</p>
+<h4>The text</h4>
+<div class="srctext"><p>Lewis's introduction: "On the 12th day of December, 1791, Daniel Boone, the founder of Kentucky, but then residing in the Valley and holding the position of Lieutenant-Colonel of Kanawha county, wrote Governor Henry Lee, regarding the military establishment of the county. His letter is characteristic of the man who wrote it:"</p><p>"For Kanaway County, 68 Privits; Lenard Cuper, Captain, at Pint plesent, 17 men; John Morris, Juner, Insine at the Bote yards 17 men. Two spyes or scutes Will be Nessesry at the pint to sarch the Banks of the River at the Crossing places. More would be Wanting if the(y) could be aloude. Those Spyes Must be Compoused of the inhabitence who Well Know the Woods and Waters from the pint to belleville, 60 mildes - No inhabitence; also from the pint to Elke, 60 mildes - No inhabitence; from Elke to the Bote yards, 20 mildes, all inhabited."</p></div>
+<h4>What it shows</h4>
+<p>In December 1791 the Kanawha country was held by a thin line of small posts and spies, with sixty-mile stretches of no inhabitants at all. That is the documented ground under the ride story. The letter mentions no siege and no Bailey; it is evidence about the place and the year, not about her.</p>
+<p class="prov">Text: the edition's proofread text of Lewis 1891, Chapter VI. Lewis's framing sentence is included; his commentary paragraph after the letter is his own and is not part of the letter. The underlying manuscript is not held in the project files.</p>
+</div>
+</details>
+<details class="src">
+<summary><span class="snum">Source 08</span><span class="stitle">Virgil A. Lewis, "Anne Bailey," The Magazine of History</span><span class="sdate">March 1910 (same text, Ohio History Journal, 1908)</span><span class="badge ">Full text</span></summary>
+<div class="sbody">
+<h4>What this is</h4>
+<p>Lewis's late chronology of Bailey's life, written after the 1901 reburial to equip the Colonel Charles Lewis Chapter, DAR, the grave's custodians, to answer questions about her. It is Lewis's own final summary of his subject, including his errors: the 1802 death year for John Bailey, disproven by the 1794 court order (Source 06), and the claim that Phebe Willey still lived in 1908, when she had died in 1906.</p>
+<h4>The text</h4>
+<div class="srctext"><p>All that was earthly of Anne Bailey, the Pioneer heroine of the Great Kanawha Valley, that has not crumbled to dust, has been removed to Point Pleasant and re-interred in Tu-Endie-Wei Park. It is, therefore, now time to eliminate from the story of her wonderful career and life of adventure, as scout and messenger, everything of a mythical, legendary, fabulous and fanciful character, and to learn to know the real narrative - the truth - regarding that record female heroism which has no parallel in the annals of the Border Wars. The keeping of her grave is now in care of the Colonel Charles Lewis Chapter, Daughters of the American Revolution, and they must answer a thousand questions regarding her whose bones they keep. Anne Bailey was herself a Daughter of the Revolution, a real one, who served her country faithfully and well when that struggle was in progress. Then this western border was the "Back Door of the Revolution," and the men and women who kept back from it the savage allies of Great Britain were the "Rear Guard of the Revolution." Anne Bailey was one of these; and the school children should be able to tell to the thousands who will henceforth visit her tomb, the real story of her life.</p>
+<p>The following facts obtained from Border annals, from official records, and from persons who knew her, will help them to do this.</p>
+<p><span class="yr">1742.</span> Anne Bailey, whose maiden name was Hennis, was born in Liverpool, England, the home of her father, who in early life had been wounded at the battle of Blenheim, while serving under Marlborough. She was named for Queen Anne.</p>
+<p><span class="yr">1747.</span> When five years of age her mother took her to London to visit relatives, and for the first time and probably the last, she saw the splendors of the British capital. While there she witnessed the execution, April 9, of Lord Lovat on a charge of treason.</p>
+<p><span class="yr">1748 to 1760.</span> She resided in Liverpool and attended school in that city.</p>
+<p><span class="yr">1761.</span> Both parents were dead and she was alone in a great city. This year she crossed the Atlantic to join her relatives, the Bells, who had emigrated to Virginia some years before. A journey over the Blue Ridge brought her to their home near Staunton in the Shenandoah Valley.</p>
+<p><span class="yr">1765.</span> She wedded Richard Trotter, who had been at Braddock's defeat and was prominent in border wars. Representatives of his family still reside in the Shenandoah Valley.</p>
+<p><span class="yr">1774.</span> One the 10th day of October, her husband was killed in the battle of Point Pleasant.</p>
+<p><span class="yr">1774 to 1785.</span> Eleven years of widowhood. When she heard of the death of her husband a strange wild dream seemed to possess her, and she vowed revenge on the Indian race. Having matured her plans she submitted them to Mrs. Moses Mann, then residing in Augusta, but afterward in Bath county. She approved them and gave a home to Anne's orphan son. It was now that Anne Bailey abandoned that home life that had once been so dear to her, and entered upon that military career which has made her name famous for all time. Clad in the male costume of the border, with rifle in hand, she attended the militia musters and urged men to go to war against the Indians in defense of hopeless women and children; or to enlist in the Continental army and fight the British. Then she became messenger and scout, going from one frontier post to another, thus continuing that carrer of female heroism which made her name a familiar one to the pioneers.</p>
+<p><span class="yr">1785.</span> She was again united in marriage, this time to John Bailey, a distinguished border leader of southwest Virginia. He had assisted in carrying Colonel Charles Lewis off the field when fatally wounded at the battle of Point Pleasant. Rev. John McCue was the officiating clergyman. (See Marriage Record, No. 1 p. 7, in the County Clerk's office at Lewisburg.)</p>
+<p><span class="yr">1788.</span> She went with her husband to Fort Lee, which was built by the Clendenins that year on the present site of the city of Charleston, the capital of West Virginia. The husband was a member of the garrison, and she served as messenger between Fort Lee and Fort Randolph, at Point Pleasant.</p>
+<p><span class="yr">1791.</span> She made her famous ride from Fort Lee to Fort Savannah at Lewisburg, to secure a supply of powder for the garrison of the former place when it was besieged by the Indians. Having obtained this she returned and thus saved the garrison and other inmates from death at savage hands. The distance between the two forts was more than a hundred miles, and the whole of it was a wilderness road.</p>
+<p><span class="yr">1800.</span> Her son William, grown to full manhood, took Mary Cooper (whose home was on the farm now owned by George Pullins, Esq., on the Kanawh river about nine miles above Point Pleasant), in a canoe, to Gallipolis, where they were united in marriage, the first Virginians married in the old French town. (See records of Gallia county, Ohio.)</p>
+<p><span class="yr">1802.</span> Her husband, John Bailey, died and was buried on the Joseph Carroll farm, fifteen miles above Charleston, on an eminence overlooking the beautiful Kanawha, and there he now reposes. A second time Anne Bailey was a widow, and she went to live with her son William Trotter. She rode back and forth from Point Pleasant to Lewisburg and Staunton, acting in the capacity of letter carrier and express messenger, and was thus employed for several years.</p>
+<p><span class="yr">1817.</span> She made her last visit to Charleston, and there and in that vicinity spent the summer of that year.</p>
+<p><span class="yr">1818.</span> She removed with her son to Harrison township, Gallia county, Ohio, he having sold his farm on the Kanawha about three miles above Point Pleasant, the preceding year, to William Sterrett; the consideration being fourteen hundred dollars, current money of Virginia. (See Records, Mason County Clerk's Office.)</p>
+<p><span class="yr">1820.</span> About this time she was a frequent visitor at Gallipolis where she was ever a welcome visitor in the homes of the old French settlers of that place. Her home was nine miles away, but she was in the habit of walking the whole distance.</p>
+<p><span class="yr">1825.</span> November 22, she died suddenly, at night, while sleeping with her two little grandchildren, one of whom, the aged Mrs. Willey, still (1908) lives at Gallipolis. For seventy-six years her remains reposed in the Trotter graveyard in the vicinty in which she lived, her grave being kept green by her descendants.</p>
+<p><span class="yr">1901.</span> The members of the Point Pleasant Battle Monument Commission learned that her relatives were willing her bones should be removed to Point Pleasant. On the 10th of October they were re-interred in Monument Par, Point Pleasant, under the auspices of the Colonel Charles Lewis, Jr., Chapter D. A. R., and there they will repose while thousands who hereafter visit the spot will learn the story of her strange and eventful life.</p></div>
+<h4>What it shows</h4>
+<p>This is Lewis summing up his own life's subject at the end of his career: the chronology he wanted the grave's custodians to teach. Read against the records on this page, it shows both his value and his limits. He cites the marriage record exactly, and he gets the reburial chain right, because he helped run it; he is wrong on John Bailey's death year, because he never found the court order this project found in 2026.</p>
+<p class="prov">Text: West Virginia Archives and History transcription (fetched December 13, 2026). The 1910 magazine itself is not held as a file in the project library. Spellings are as transcribed, including "carrer," "Kanawh," "vicinty," and "Monument Par."</p>
+</div>
+</details>
+<h3>More of the record</h3>
+<div class="compact">
+<article><h3>The Census Page</h3><p>The 1820 federal census lists her son William Trotter's household in Harrison Township, Gallia County, Ohio, on stamped page 47 of the county's returns.</p><p class="credit">U.S. Census 1820, NARA M33, Roll 88</p></article>
+<article><h3>Where She Is Not</h3><p>The Library of Virginia's Public Service Claims, Bounty Land Claims, Land Office Military Certificates, pension declarations, and State Pensions hold no Anne Bailey, Trotter, or Hennis in any spelling, and no widow's pension under either married name.</p><p class="credit">Research conducted for the annotated edition, 2026</p></article>
+<article><h3>Two Graves, One Stone</h3><p>She was buried in 1825 in the Trotter family ground on her son's Gallia County farm (the Trotter Cemetery, at 38.70841, -82.27348), and lay there seventy-six years. Exhumed on October 5, 1901, she was reinterred on October 10 at Tu-Endie-Wei Park under the Colonel Charles Lewis Chapter of the DAR. The stone the Daughters set does not waste words: born in Liverpool, died 1825, Revolutionary Scout.</p><p class="credit">DVB; Historical Marker Database; the marker as it stands</p></article>
+</div>
+</section>
+<section class="section" id="people">
+<h2>The people</h2>
+<div class="compact">
+<article><h3>Richard Trotter</h3><p class="role">First Husband</p><p>A veteran of the French and Indian War who had marched in the campaign that ended at Braddock's defeat in 1755. He married Anne Hennis in 1765 and fell at the Battle of Point Pleasant on October 10, 1774, leaving her a widow with a young son.</p></article>
+<article><h3>John Bailey</h3><p class="role">Second Husband</p><p>Married Anne in Greenbrier County on November 3, 1785, and lived with her at Fort Lee, where tradition places him in the garrison. He died by November 1794, when Anne presented his will in the Kanawha County court.</p></article>
+<article><h3>William Trotter</h3><p class="role">Her Son</p><p>Born about 1767 to Anne and Richard Trotter. He sold his Kanawha farm, removed to Gallia County, Ohio, in March 1818, and became a large landowner and a justice of the peace.</p></article>
+<article><h3>Mary Irion and Phebe Willey</h3><p class="role">Her Granddaughters, His Witnesses</p><p>Lewis's named witnesses, the granddaughters who carried Anne's memory in the family and gave it, in their old age, to the man who wrote it down. Phebe, born January 6, 1818, was the elder of the two granddaughters who slept the night in Anne's room when she died, and Lewis's account of that night rests on her testimony.</p></article>
+<article><h3>Anne Newport Royall</h3><p class="role">The Writer Who Met Her</p><p>Traveler, journalist, and one of the first women to make a living by the pen in America. She met Anne in old age and printed her account in 1826, preserving Anne's own description of her working life.</p></article>
+<article><h3>General Lewis Newsom</h3><p class="role">The Boy Who Saw Her</p><p>Born in Virginia in October 1785, apprenticed to a tanner at Lewisburg as a boy, and settled at Gallipolis in April 1807, where he became a general of militia and a pillar of the town. He had seen Anne on her rounds through Greenbrier as a boy, and the account he prepared in his old age gave Ellet the first full telling of the ride in 1852, and the first printed proposal to bring Anne home.</p></article>
+<article><h3>Elizabeth F. Ellet</h3><p class="role">The First Full Telling</p><p>Historian of the women of the Revolution and the frontier, whose <i>Pioneer Women of the West</i> (1852) printed the siege and the ride complete, from Newsom's account, before any poem or magazine version. Later authorities misdated the legend's print debut to the 1860s.</p></article>
+<article><h3>Charles Robb</h3><p class="role">The Poet</p><p>A United States Army officer who heard Anne's story from a mountaineer while posted at Gauley Bridge in 1861 and made it a poem, &ldquo;Anne Bailey's Ride: A Legend of the Kanawha,&rdquo; in close imitation of Sir Walter Scott. Lewis reprinted the poem whole inside the biography, where it carried the legend to generations of readers.</p></article>
+<article><h3>John P. Austin and Norman Gibson</h3><p class="role">The Men Who Brought Her Home</p><p>The two Mason County men who crossed the river in October 1901, opened the grave in the Trotter burying ground with her relatives' consent, and carried Anne home. Austin was president of the Point Pleasant Battle Monument Commission.</p></article>
+<article><h3>Livia Poffenbarger and the Colonel Charles Lewis Chapter, DAR</h3><p class="role">The Women Who Decided</p><p>The chapter was organized in Livia Poffenbarger's home in the spring of 1901, and its women decided that a scout buried in an Ohio farm graveyard belonged home in West Virginia ground. The chapter took custody of the grave at Tu-Endie-Wei and kept it.</p></article>
+<article><h3>Daniel Boone</h3><p class="role">The Valley's Neighbor</p><p>Boone lived in the Kanawha Valley in Anne's years there, served as the county's lieutenant colonel, and sat with George Clendenin in the Virginia General Assembly in 1791. His letter of December 12, 1791, printed by Lewis, is the valley's military condition in the year of the ride, in his own hand and spelling.</p></article>
+<article><h3>Cornstalk</h3><p class="role">The Other Name on the Ground</p><p>The Shawnee leader whose force killed Richard Trotter at Point Pleasant in 1774, murdered under a flag of truce at Fort Randolph in 1777. In 1954 the state laid what was left of him, sealed in an aluminum box in the heart of a four ton stone, near Anne at Tu-Endie-Wei.</p></article>
+</div>
+</section>
+<section class="section" id="tales">
+<h2>The tales</h2>
+<p>Around the documented life grew the tales, told at Fort Lee and retold for a century before Lewis gathered them.</p>
+<div class="compact">
+<article><h3>The Hollow Log</h3><p>Chased above present day Winfield, Anne hid in a hollow sycamore log while her pursuers rested on the log itself, then stole her horse back in the night and screamed her defiance as she escaped. No early source tells it.</p></article>
+<article><h3>The Twenty Geese</h3><p>Hired to drive twenty geese from Greenbrier to Captain William Clendenin, she arrived with nineteen and was refused full pay, whereupon she produced the twentieth goose, dead, from her bag, and collected. A contractor who read her contract closely.</p></article>
+<article><h3>The White Squaw of the Kanawha</h3><p>So the tradition explains her survival: the Shawnee, it was said, believed Anne mad, and therefore under the special care of the Great Spirit, and let her pass unharmed where no other rider could go. None dared call her Mad Anne to her face.</p></article>
+<article><h3>A Horse Named Liverpool</h3><p>For the ride, the garrison voted her the best horse they had: black, with white feet and a blazed face. She named him Liverpool, for the city of her birth, and he carried the powder home.</p></article>
+<article><h3>The Fence Rail Cabin</h3><p>In Ohio, offered a place in her son's house, she refused it and built her own cabin out of fence rails on his farm, and lived in it on her own terms to the end. The 1888 engraving of it stands beside her portrait in the front of Lewis's book.</p></article>
+<article><h3>Her Dram</h3><p>Lewis defends her like a lawyer: she would take a drink, on the testimony of witnesses he names, and the charges beyond that he denies. Royall, who met her, simply notes she was &ldquo;fond of a dram.&rdquo;</p></article>
+</div>
+</section>
+<section class="section" id="places">
+<h2>Visit her valley</h2>
+<div class="compact">
+<article><h3>Fort Lee</h3><p class="where">Charleston, West Virginia</p><p>The fort she scouted for and saved stands in memory at Brooks Street and Kanawha Boulevard, where the state highway marker tells its story and a Charleston marker nearby names Mad Anne among the scouts who once lived there.</p></article>
+<article><h3>Tu-Endie-Wei Park</h3><p class="where">Point Pleasant, West Virginia</p><p>Her final resting place, where the Kanawha meets the Ohio, in the park that honors the Battle of Point Pleasant. She was laid here in 1901, home at last among her own.</p></article>
+<article><h3>The Battle Ground</h3><p class="where">Point Pleasant, West Virginia</p><p>The 1774 battlefield where her first husband fell and her legend began, marked by the great monument at the river's edge.</p></article>
+<article><h3>Her Ohio Years</h3><p class="where">Gallia County, Ohio</p><p>Across the river in Harrison Township she spent her last years with her son's family and was first laid to rest in the Trotter burying ground, before West Virginia called her home.</p></article>
+<article><h3>Fort Savannah</h3><p class="where">Lewisburg, West Virginia</p><p>The ride's destination: the fort on the Big Levels of Greenbrier where the powder was kept, a hundred miles from Fort Lee by the wilderness trace. The road she rode became the James River and Kanawha Turnpike, and is followed today, roughly, by U.S. Route 60, the Midland Trail.</p></article>
+<article><h3>The Blockhouse Table</h3><p class="where">West Virginia State Museum, Charleston</p><p>A table made from the wood of Fort Lee's own blockhouse stands in the State Museum at the Capitol Complex, a piece of the fort itself, kept a few blocks from where it stood.</p></article>
+</div>
+</section>
+<section class="section" id="today">
+<h2>Her name on the land</h2>
+<div class="compact">
+<article><h3>Anne Bailey Elementary</h3><p>The school in St. Albans that bears her name, where the Anne Bailey Chapter of the DAR placed a plaque in 1961. Generations of valley children have learned under her name.</p></article>
+<article><h3>The Ann Bailey Lookout</h3><p>The lookout tower and trail at Watoga State Park carry her name over the Greenbrier hills, country she rode in life, whether or not she ever stood on that exact ground.</p></article>
+<article><h3>The Markers</h3><p>The Fort Lee highway marker on Kanawha Boulevard, erected by the state, the 1915 monument at the fort's site, and the Charleston marker that names her among its scouts: her story, posted on the streets she served.</p></article>
+<article><h3>Tu-Endie-Wei</h3><p>Four green acres where the Kanawha meets the Ohio: the battle monument, Cornstalk's memorial, the Mansion House Museum, and Anne's grave, in the state's keeping.</p></article>
+<article><h3>The Chapters</h3><p>The Colonel Charles Lewis Chapter brought her home in 1901. The Anne Bailey Chapter, organized at Charleston in 1957, bears her name in the city she defended.</p></article>
+</div>
+</section>
+<section class="section story" id="author">
+<h2>Virgil A. Lewis</h2>
+<p>The Mason County schoolteacher who became West Virginia's first State Historian, and who wrote Anne Bailey down before the last voices that remembered her were gone.</p>
+<h3>The Author · 1848 to 1912</h3>
+<p>Virgil Anson Lewis was born in Mason County, in the valley his most famous subject had ridden. Largely self-educated, he taught school, read law, and became one of the organizers of the West Virginia Historical and Antiquarian Society in 1890. His <i>History of West Virginia</i> (1889) was commended by the legislature as a standard authority for the schools.</p>
+<p>He published the <i>Life and Times of Anne Bailey</i> in 1891, the same year he served as mayor of Mason City. In 1905 Governor Dawson appointed him the first director of the new Bureau of Archives and History, making him West Virginia's first State Historian and Archivist, an office he held until his death in 1912. And when Anne came home in 1901, Lewis, as secretary of the Point Pleasant Battle Monument Commission, helped bring her there, and told that story in print himself.</p>
+<h3>The book he wrote in 1891</h3>
+<p>Lewis gathered Anne's story from people who had known her, including two of her granddaughters, and published <i>Life and Times of Anne Bailey</i> in 1891. It is the fullest telling of her life ever made, and the reason her story survived. The 2026 annotated edition adds a short life of Lewis to the book itself, alongside a foreword, an introduction, and 57 sourced notes.</p>
+<p>Joshua A. Lanham edited the 2026 annotated edition.</p>
+</section>
+<section class="section" id="research">
+<h2>The Research</h2>
+<p>What two centuries of telling left out, and what the record still holds: the findings behind the edition's 57 notes.</p>
+<div class="compact">
+<article><h3>The 57 notes</h3><p>The edition carries 57 sourced annotations, each keyed to a passage of Lewis's text and each naming its source. The text itself was proofread against the 1891 page images, about 590 corrections across two independent readings, every disagreement settled against the page, and Lewis's own four footnotes restored. His errors are preserved as printed and flagged in the notes, never silently corrected.</p></article>
+<article><h3>The ride was in print in 1852</h3><p>The powder ride was first told in full in print by Elizabeth F. Ellet in 1852 (Source 04), from Gen. Lewis Newsom's prepared account, not in the 1860s as the Dictionary of Virginia Biography states, and not in 1856 as Hall claims. Newsom himself was recovered in the process: born October 1785, a tanner's apprentice at Lewisburg from 1803 to 1807, his boyhood sighting of Anne fits her Greenbrier gift rounds of the 1790s. The boy of fourteen in Howe's 1888 account was his son, Junius Lewis Newsom.</p></article>
+<article><h3>The earliest monument proposal</h3><p>Ellet's page 253 prints Newsom proposing in 1852 that Anne's remains be removed to the fort site at Charleston and honored with a monument, the earliest such proposal anywhere. It was carried out in 1901, to Point Pleasant instead, with Lewis himself serving the commission that did it.</p></article>
+<article><h3>Worcester, 1833</h3><p>Her obituary's false age carried her name into J. E. Worcester's longevity table (Source 03), the earliest located print notice after the obituary itself, and one no Bailey writer examined in this research cites. The later longevity books were read entire to test whether the entry traveled further. It did not.</p></article>
+<article><h3>The will that was never proved</h3><p>This project's own record find (Source 06): on November 3, 1794, Anne produced John Bailey's will in the Kanawha County court; the witnesses did not appear, probate was deferred, and no later term through 1803 ever proved it. The will's text survives nowhere in the filmed records. The find corrects the received line that Anne probated the will, and Lewis's printed death year of 1802.</p></article>
+<article><h3>What is not there</h3><ul><li>Library of Virginia: Public Service Claims, Bounty Land Claims, Land Office Military Certificates, pension declarations, and State Pensions searched entire under Bailey, Trotter, and Hennis in all spellings. Anne is absent everywhere, including any widow's pension under either married name.</li><li>Liverpool registers: FreeREG transcripts of every surviving Liverpool register of her generation searched in exact, wildcard, and sound-alike passes. No Hennis baptism, marriage, or burial, 1735 to 1760. Transcripts are not originals, so the finding is stated as not located, never disproven.</li><li>Royall's newspapers: all 1,132 digitized issues of Paul Pry and The Huntress searched. No second Royall passage on Bailey exists in her own papers.</li><li>Withers and Kercheval: full texts searched; no Anne Bailey in either.</li></ul></article>
+<article><h3>Still open</h3><p>The hunt continues three times a day. Known open ground includes the original St Nicholas, Liverpool registers (the negative above rests on transcripts), the Point Pleasant Weekly Register for the reburial months of 1901, a fresh photograph of the DAR grave stone's date, and a shelf of print-only works to be read before any claim stronger than "not located in" is printed.</p></article>
+</div>
+</section>
+<section class="section" id="print">
+<h2>Two hundred years of telling</h2>
+<ol>
+<li><b>1825</b><div>Her obituary in the Gallipolis <i>Gallia Free Press</i> (December 3) tells a ride for powder for the first time, on Colonel Clendenin's authority, and claims she was at least 115.</div></li>
+<li><b>1826</b><div>Anne Newport Royall's <i>Sketches</i> prints Anne in her own words, the only account by a writer who met her.</div></li>
+<li><b>1833</b><div>Worcester's &ldquo;Remarks on Longevity&rdquo; enters her in a scientific table at 115, the obituary's claim dressed as data.</div></li>
+<li><b>1852</b><div>Ellet's <i>Pioneer Women of the West</i> gives the siege and the ride their first full telling, from General Lewis Newsom's account, and first proposes bringing her home.</div></li>
+<li><b>1861</b><div>Charles Robb, at Gauley Bridge, hears the story from a mountaineer and writes the poem &ldquo;Anne Bailey's Ride.&rdquo;</div></li>
+<li><b>1888</b><div>Henry Howe's Centennial Edition of the <i>Historical Collections of Ohio</i> supplies the portrait and the cabin engraving, the face the world knows her by.</div></li>
+<li><b>1891</b><div>Lewis publishes the <i>Life and Times</i>, the book that fixes her story in full, from witnesses who had known her.</div></li>
+<li><b>1908 and 1910</b><div>Lewis tells the homecoming himself in the <i>Ohio History Journal</i> (1908), and prints his late chronology of her life in the <i>Magazine of History</i> (1910).</div></li>
+<li><b>1935</b><div>Roy Bird Cook's <i>Annals of Fort Lee</i> searches the payrolls, the Clendenin papers, and the Draper manuscripts for her, the great documentary search of the tradition.</div></li>
+<li><b>1955 to 1956</b><div>Grace McCartney Hall's &ldquo;Anne Bailey in West Virginia Tradition,&rdquo; in <i>West Virginia History</i>, traces how the tradition grew, the essential modern study.</div></li>
+<li><b>2012</b><div>The <i>West Virginia Encyclopedia</i> (e-WV) carries her entry, &ldquo;Mad Anne Bailey,&rdquo; alongside its entries for Fort Lee and for Lewis himself.</div></li>
+<li><b>2017</b><div>Cullen Gwin's <i>Mad Anne and the Gunpowder Ride</i> carries the ride to young readers as a children's book.</div></li>
+<li><b>2026</b><div>This annotated edition joins the shelf.</div></li>
+</ol>
+</section>
+<section class="section" id="faq">
+<h2>Before you ask</h2>
+<details><summary>Where can I buy the book?</summary><p>The paperback and Kindle editions are on Amazon. The hardcover is a library edition available to libraries and bookstores through IngramSpark: ask your library's acquisitions desk to order ISBN 979-8-1684-1869-0.</p></details>
+<details><summary>What is new in this edition?</summary><p>Lewis's complete 1891 text, proofread against the original page images, with an original foreword and introduction, the first life of Virgil A. Lewis printed inside his own book, his four footnotes restored, 57 sourced notes, and a full bibliography.</p></details>
+<details><summary>Is the powder ride real?</summary><p>Anne's ammunition carrying is attested by Anne Newport Royall, who met her and printed her own words in 1826, and a ride for powder appears in her 1825 obituary. The full siege and rescue, as Lewis stages it, is explored scene by scene in the edition's notes.</p></details>
+<details><summary>Can I visit the places in her story?</summary><p>Yes. The Fort Lee marker in Charleston, Tu-Endie-Wei Park and her grave in Point Pleasant, the Midland Trail drive to Lewisburg, and the blockhouse table at the West Virginia State Museum are all public.</p></details>
+<details><summary>Who was Virgil A. Lewis?</summary><p>West Virginia's first State Historian and Archivist, a Mason County schoolteacher who became the state's great collector of its frontier memory. He knew people who had known Anne, and he helped bring her remains home in 1901. His life is told in full in the edition's front matter.</p></details>
 </section>
 </main>
 <footer>
